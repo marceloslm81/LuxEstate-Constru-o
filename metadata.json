@@ -1,0 +1,7 @@
+{
+  "name": "LuxEstate & Construção",
+  "description": "Uma plataforma imobiliária e de construção de alto padrão, oferecendo soluções elegantes para venda, locação, incorporação e design de interiores com uma experiência de usuário premium.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
